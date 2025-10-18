@@ -1,0 +1,242 @@
+const employees = [
+  {
+    id: 1,
+    firstName: "Rajesh",
+    email: "e@gmail.com",
+    password: "123",
+    taskCounts: {
+      active: 2,
+      newTask: 1,
+      completed: 1,
+      failed: 0,
+    },
+    tasks: [
+      {
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+        title: "Finish report",
+        description: "Complete the monthly sales report",
+        date: "2025-10-20",
+        category: "Work",
+      },
+      {
+        active: false,
+        newTask: false,
+        completed: true,
+        failed: false,
+        title: "Client meeting",
+        description: "Discuss project requirements",
+        date: "2025-10-15",
+        category: "Meeting",
+      },
+      {
+        active: true,
+        newTask: false,
+        completed: false,
+        failed: false,
+        title: "Update website",
+        description: "Add new product details",
+        date: "2025-10-25",
+        category: "Development",
+      },
+    ],
+  },
+  {
+    id: 2,
+    firstName: "Priya",
+    email: "employee2@example.com",
+    password: "123",
+    taskCounts: {
+      active: 2,
+      newTask: 1,
+      completed: 1,
+      failed: 0,
+    },
+    tasks: [
+      {
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+        title: "Design logo",
+        description: "Create a new logo for marketing",
+        date: "2025-10-22",
+        category: "Design",
+      },
+      {
+        active: true,
+        newTask: false,
+        completed: false,
+        failed: false,
+        title: "Email campaign",
+        description: "Send campaign to subscribers",
+        date: "2025-10-18",
+        category: "Marketing",
+      },
+      {
+        active: false,
+        newTask: false,
+        completed: true,
+        failed: false,
+        title: "Team training",
+        description: "Complete training sessions",
+        date: "2025-09-30",
+        category: "HR",
+      },
+    ],
+  },
+  {
+    id: 3,
+    firstName: "Arjun",
+    email: "employee3@example.com",
+    password: "123",
+    taskCounts: {
+      active: 2,
+      newTask: 1,
+      completed: 1,
+      failed: 0,
+    },
+    tasks: [
+      {
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+        title: "Code review",
+        description: "Review pull requests",
+        date: "2025-10-19",
+        category: "Development",
+      },
+      {
+        active: false,
+        newTask: false,
+        completed: true,
+        failed: false,
+        title: "Fix bug",
+        description: "Resolve login issue",
+        date: "2025-10-10",
+        category: "Development",
+      },
+      {
+        active: true,
+        newTask: false,
+        completed: false,
+        failed: false,
+        title: "Update docs",
+        description: "Add new API docs",
+        date: "2025-10-23",
+        category: "Documentation",
+      },
+    ],
+  },
+  {
+    id: 4,
+    firstName: "Sneha",
+    email: "employee4@example.com",
+    password: "123",
+    taskCounts: {
+      active: 2,
+      newTask: 1,
+      completed: 0,
+      failed: 1,
+    },
+    tasks: [
+      {
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+        title: "Social media posts",
+        description: "Prepare posts for next week",
+        date: "2025-10-21",
+        category: "Marketing",
+      },
+      {
+        active: false,
+        newTask: false,
+        completed: false,
+        failed: true,
+        title: "Budget review",
+        description: "Review quarterly budget",
+        date: "2025-10-05",
+        category: "Finance",
+      },
+      {
+        active: true,
+        newTask: false,
+        completed: false,
+        failed: false,
+        title: "Customer feedback",
+        description: "Analyze customer feedback",
+        date: "2025-10-24",
+        category: "Support",
+      },
+    ],
+  },
+  {
+    id: 5,
+    firstName: "Vikram",
+    email: "employee5@example.com",
+    password: "123",
+    taskCounts: {
+      active: 2,
+      newTask: 1,
+      completed: 1,
+      failed: 0,
+    },
+    tasks: [
+      {
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+        title: "Prepare presentation",
+        description: "Prepare slides for conference",
+        date: "2025-10-26",
+        category: "Work",
+      },
+      {
+        active: false,
+        newTask: false,
+        completed: true,
+        failed: false,
+        title: "Inventory check",
+        description: "Check warehouse inventory",
+        date: "2025-10-12",
+        category: "Logistics",
+      },
+      {
+        active: true,
+        newTask: false,
+        completed: false,
+        failed: false,
+        title: "Update software",
+        description: "Install latest updates",
+        date: "2025-10-27",
+        category: "IT",
+      },
+    ],
+  },
+];
+
+const admin = [
+  {
+    id: 1,
+    email: "utkarshshrivastava102002@gmail.com",
+    password: "123",
+    firstName: "Utkarsh",
+  },
+];
+
+export const setLocalStorage = () => {
+  localStorage.setItem("employees", JSON.stringify(employees));
+  localStorage.setItem("admin", JSON.stringify(admin));
+};
+
+export const getLocalStorage = () => {
+  const employeesData = JSON.parse(localStorage.getItem("employees"));
+  const adminData = JSON.parse(localStorage.getItem("admin"));
+  return { employees: employeesData, admin: adminData };
+};
