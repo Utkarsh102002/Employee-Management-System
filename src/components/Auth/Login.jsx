@@ -64,6 +64,13 @@ const Login = ({ handleLogin }) => {
             Log In
           </button>
         </form>
+        <div>
+          Testing Accounts:
+          <br />
+          Admin:utkarshshrivastava102002@gmail.com password:123
+          <br />
+          Employee:e@gmail.com password:123
+        </div>
       </div>
     </div>
   );

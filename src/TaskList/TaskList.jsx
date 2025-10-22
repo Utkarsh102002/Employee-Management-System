@@ -25,7 +25,7 @@ const TaskList = ({ data }) => {
   return (
     <div
       id="tasklist"
-      className="overflow-x-auto flex gap-5 items-start justify-start px-5 py-5 mt-10 h-[50%] w-full"
+      className=" overflow-x-auto flex gap-5 items-start justify-start px-5 py-5 mt-10 h-[50%] w-full"
     >
       {data?.tasks?.map((task, index) => renderTask(task, index))}
     </div>

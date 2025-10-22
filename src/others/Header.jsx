@@ -12,7 +12,7 @@ const Header = ({ data, changeUser }) => {
         <h1 className="text-white text-3xl font-semibold">
           Hello <br />
           <span className="text-emerald-400">
-            {data?.firstName || "Admin"} 👋
+            {data?.firstName || "Utkarsh"} 👋
           </span>
         </h1>
         <button

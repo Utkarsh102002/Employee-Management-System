@@ -2,7 +2,7 @@ import React from "react";
 
 const TaskListNumbers = ({ data }) => {
   return (
-    <div className="mt-10 flex flex-wrap justify-center gap-5 px-4">
+    <div className="mt-5 flex flex-wrap justify-center gap-5 px-4 h-1/3">
       <div className="rounded-2xl py-5 px-10 h-40 w-40 bg-red-400 flex flex-col items-center justify-center">
         <h2 className="text-3xl font-semibold">{data.taskCounts.newTask}</h2>
         <h3 className="text-xl font-medium mt-2">New Task</h3>

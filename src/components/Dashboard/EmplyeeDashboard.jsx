@@ -6,12 +6,12 @@ import TaskList from "../../TaskList/TaskList";
 const EmplyeeDashboard = (props) => {
   const [employeeData, setEmployeeData] = useState(props.data);
 
-  // Auto-refresh employee data from localStorage
+  
   useEffect(() => {
-    // Initial set
+   
     setEmployeeData(props.data);
 
-    // Set up interval to check for updates
+
     const interval = setInterval(() => {
       const employees = JSON.parse(localStorage.getItem("employees"));
       if (employees && props.data?.email) {
@@ -22,7 +22,7 @@ const EmplyeeDashboard = (props) => {
           setEmployeeData(updatedEmployee);
         }
       }
-    }, 1000); // Check every 1 second
+    }, 1000);
 
     return () => clearInterval(interval);
   }, [props.data]);
@@ -36,7 +36,7 @@ const EmplyeeDashboard = (props) => {
   }
 
   return (
-    <div className="p-5 bg-[#1c1c1c] h-screen overflow-hidden">
+    <div className="p-5 bg-[#1c1c1c] h-screen ">
       <Header changeUser={props.changeUser} data={employeeData} />
       <TaskListNumbers data={employeeData} />
       <TaskList data={employeeData} />
